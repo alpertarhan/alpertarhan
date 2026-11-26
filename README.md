@@ -1,28 +1,34 @@
 <!-- ponytail: profile README — plain prose, no animated widgets, no badge walls.
      GitHub already shows the contribution graph; the site is linked exactly once
-     per section. Deleted .github/workflows/badges.yml (nothing dynamic left). -->
+     per section. index.html is the GitHub Pages redirector to alpertarhan.dev;
+     Pages serves it from main / (root) — keep it so old links keep resolving. -->
 
 # Alper Tarhan
 
-Software engineer based in Turkey. I build backend systems in .NET Core,
-design and tune relational databases (PostgreSQL, SQL Server), and run
-containerized infrastructure with Docker, Kubernetes, and automated CI/CD
-pipelines. Most of my open-source time currently goes into tooling for AI
-coding agents.
+Software engineer based in Turkey. Most of my open-source time goes into
+tooling for AI coding agents: context management, inter-agent messaging,
+and extensions for the Pi and omp coding agents. I also build backend
+systems in .NET Core, design and tune relational databases (PostgreSQL,
+SQL Server), and run containerized infrastructure with Docker, Kubernetes,
+and automated CI/CD pipelines.
 
 Portfolio, blog, and contact: **[alpertarhan.dev](https://alpertarhan.dev)**
 
 ## Selected work
 
 - **[pi-smart-compact](https://github.com/alpertarhan/pi-smart-compact)** —
-  verification-oriented context compaction for the Pi coding agent.
-  TypeScript, MIT, published on [npm](https://www.npmjs.com/package/pi-smart-compact).
-- **[pi-tracker](https://github.com/alpertarhan/pi-tracker)** —
-  token and cost analytics for Pi: a terminal dashboard with budgets by
-  model, project, and session.
+  context management for the Pi coding agent: recoverable cleanup, verified
+  compaction, session navigation, and project memory. TypeScript, MIT,
+  published on [npm](https://www.npmjs.com/package/pi-smart-compact).
+- **[agent-mesh](https://github.com/alpertarhan/agent-mesh)** —
+  local messaging between coding agents across harnesses (Pi, omp, OpenCode,
+  Claude Code, Codex, and more). One Go binary, local Unix socket, no hosted
+  service.
+- **[omp-forgejo](https://github.com/alpertarhan/omp-forgejo)** —
+  multi-server Forgejo workflows, watches, reviews, and Actions tools for
+  the omp coding agent.
 
-More across the [Pi ecosystem](https://github.com/search?q=owner%3Aalpertarhan+archived%3Afalse&type=repositories),
-or browse [all repositories](https://github.com/alpertarhan?tab=repositories).
+More in [my other repositories](https://github.com/search?q=owner%3Aalpertarhan+archived%3Afalse&type=repositories).
 
 ## How I work
 
