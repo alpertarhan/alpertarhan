@@ -12,7 +12,7 @@ systems in .NET Core, design and tune relational databases (PostgreSQL,
 SQL Server), and run containerized infrastructure with Docker, Kubernetes,
 and automated CI/CD pipelines.
 
-Portfolio, blog, and contact: **[alpertarhan.dev](https://alpertarhan.dev)**
+Portfolio and contact: **[alpertarhan.dev](https://alpertarhan.dev)**
 
 ## Selected work
 
@@ -24,9 +24,6 @@ Portfolio, blog, and contact: **[alpertarhan.dev](https://alpertarhan.dev)**
   local messaging between coding agents across harnesses (Pi, omp, OpenCode,
   Claude Code, Codex, and more). One Go binary, local Unix socket, no hosted
   service.
-- **[omp-forgejo](https://github.com/alpertarhan/omp-forgejo)** —
-  multi-server Forgejo workflows, watches, reviews, and Actions tools for
-  the omp coding agent.
 
 More in [my other repositories](https://github.com/search?q=owner%3Aalpertarhan+archived%3Afalse&type=repositories).
 
