@@ -8,7 +8,7 @@
 I build the infrastructure AI coding agents run on, and the production systems
 under it: orchestration, context management, messaging between agents, and the
 interfaces and services that hold them up. Software engineer in Turkey, in the
-industry since 2022. TypeScript first, then C#/.NET, Go and Rust.
+industry since 2019. TypeScript first, then C#/.NET, Go and Rust.
 
 ## Selected work
 
