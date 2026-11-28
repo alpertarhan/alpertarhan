@@ -64,7 +64,6 @@ The rest of the retrospective, with a measured figure for each work, is at
 
 ## Contact
 
-For contract work or a collaboration:
 [alper@alpertarhan.dev](mailto:alper@alpertarhan.dev) ·
 [LinkedIn](https://www.linkedin.com/in/alper-tarhan/) ·
 [X](https://x.com/alpertarhandev)
